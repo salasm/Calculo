@@ -1,0 +1,124 @@
+#set page(
+  numbering: "1.",               
+  number-align: center,           
+)
+
+
+#align(center)[= ACTIVIDAD 1]
+\
+_Miguel Salas García_\
+_23/11/2025_
+\
+\
+1. Simplifica la siguiente expresión con potencias:
+$
+(a^3 b^4 c^7)/(a^(-2) b^5 √((c) )) = a^3 a^2 b^4 b^(-5) c^7 c^(-1/2) = a^(3+2) b^(4-5) c^(7-1/2) = a^5 b^(-1) c^(13/2) = (a^5 sqrt(c^13))/b
+$  
+
+2. Calcular el cociente de potencias:
+
+$
+(2^3 3^2)/(3^3 2) = 2^3 2^(-1) 3^2 3^(-3) = 2^(3-1) 3^(2-3) = 2^2 3^(-1)  =  2^2/3 = 4/3 
+$
+
+3. Calcular $
+((2 3/9:3)^(-1)/((9/4)^2 (2/5)^(-1) ))$
+
+$
+"numerador" &= ((2 1/3)/3)^(-1) = (2/9)^(-1) = 9/2 = 3^2 2^(-1) \
+"denominador"&= (3^2 / 2^2)^2 5/2 = 3^4 2^(-4) 2^(-1) 5 = 3^4 2^(-5) 5   \
+"numerador/denominador" &= (3^2 2^(-1)) / (3^4 2^(-5) 5 ) = 3^2 2^(-1) 3^(-4) 2^5 5^(-1) \ &= 3^(2-4) 2^(-1+5) 5^(-1) = 3^(-2) 2^4 5^(-1) = 2^4/(3^2 5) = 16/45
+$
+
+4. Calcular y: 
+
+$
+log_2 y^3 &= 6 "//"
+y^3 &= 2^6 "//"
+y &= root(3, 2^6) = 2^(6/3) = 2^2 = 4
+$
+
+5. Sea $log_10 2 = 0.3010$, calcula el siguiente logaritmo: $log_10 root(4,8)$.
+
+$
+log_10 root(4, 2^3) = log_10 2^(3/4) = 3/4 log_10 2 = 3/4 dot 0.3010 =  0.2257
+$
+
+6.	Convierte los siguientes ángulos de radiantes a grados sexagesimales: 3 rad, 2π/5 rad, 3π/20.
+
+$
+3 dot (180°)/pi  &= 171.88° "//"
+2 pi/5 dot (180°)/pi &= (360°)/5 = 72° "//"
+3 pi/20 dot (180°)/pi &= (540°)/20 = 27°
+$
+
+\
+7. Sabiendo que $cos alpha = 1/4$ y que el ángulo está en el primer cuadrante, calcular las restantes razones trigonométricas para dicho ángulo.
+
+   _Si $alpha$ está en el primer cuadrante, todos los valores trigonométricos serán positivos. Usando el teorema de Pitágoras_: 
+$ 
+sin^2 alpha &= 1 - (1/4)^2 = 1 - 1/16 = 15/16 \
+sin alpha &= sqrt(15/16) = sqrt(15)/4 "//"
+tan alpha = (sin alpha) / (cos alpha) = (sqrt(15)/4) / (1/4) = sqrt(15) \
+sec alpha &= 1 / (cos alpha) = 1 / (1/4) = 4 "//" csc alpha = 1 / (sin alpha ) = 1 / (sqrt(15)/4) = 4 / sqrt(15) \
+cot alpha &= 1 / (tan alpha) = 1 / sqrt(15)
+$
+
+
+8. Calcula la altura de una torre de refrigeración de una central nuclear sabiendo que la sombra mide 271 metros cuando los rayos solares forman un ángulo de 30˚.
+
+  _altura torre = h_ \
+  _sombra = 271 m_ \
+  _ángulo rayos solares $alpha$ = 30º_
+
+#image("torre.png", width: 200pt)
+$ 
+tan(30°) &= h/271 "//"
+h &= tan(30°) dot 271 = 1/ sqrt(3) dot 271 =  156,46 m
+$
+  
+9. Calcula sin usar la calculadora ni tablas trigonométricas: $cos(5pi/12), cos(7pi/6)$. 
+\
+
+_Primero simplificamos $5pi/12$ para luego poder aplicar el coseno de una suma de ángulos._
+$
+5pi/12 &= 2pi/12 + 3pi/12 = pi/6 + pi/4 \
+cos(pi/6 + pi/4) &= cos(pi/6)cos(pi/4) - sin(pi/6)sin(pi/4)
+$
+
+_Pasamos de radianes a grados sexagesimales multiplicando por $180/pi$ y despejamos senos y cosenos por deducción._
+$
+pi/6 dot 180/pi &= 30° "//"
+pi/4 dot 180/pi = 45° \
+sin(30°) = 1/2 "//" cos(30°) &= sqrt(3)/2 "//" cos(45°) = sin(45°) = sqrt(2)/2  \
+cos(30°)cos(45°) - sin(30°)sin(45 °) &= sqrt(3)/2 dot sqrt(2)/2 - 1/2dot sqrt(2)/2 =
+sqrt(6)/4 - sqrt(2)/4 \
+cos(5pi/12) &= (sqrt(6) - sqrt(2))/4
+$
+
+_Hacemos el mismo proceso con $7pi/6$._ 
+\
+$
+7pi/6 &= pi + pi/6  \
+cos(pi + pi/6) &= cos(pi)cos(pi/6) - sin(pi)sin(pi/6) \
+pi dot 180/pi &= 180° "//" pi/6 dot 180/pi= 30° \
+sin(180°) = 0 "//" cos(180°) &= -1 "//" sin(30°) = 1/2 "//" cos(30°) = sqrt(3)/2 \
+cos(180°)cos(30°) - sin(180°)sin(30°) &= -1 dot sqrt(3)/2 - 0 dot 1/2 \
+cos(7pi/6) &= -sqrt(3)/2 
+$
+10. Calcular el seno, el coseno y la tangente de 105˚ en función del ángulo 210˚. 
+
+_Usando los teoremas del ángulo mitad podemos sacar las razones trigonométricas de 105°._
+$
+(210°)/2 &= 105° "//" cos(210°) = - sqrt(3)/2 \
+sin((210°)/2) &= sqrt((1 - cos(210°))/2) = sqrt((1 + sqrt(3)/2)/2) "//" 1+ sqrt(3)/2 &= (2 + sqrt(3))/2 \
+sin((210°)/2) &= sqrt(((2 + sqrt(3))/2)/2) = sqrt((2 + sqrt(3))/4) = sqrt(2 + sqrt(3))/2
+$
+_105º está en el II cuadrante por tanto el coseno y la tangente serán negativos._ 
+\
+$
+cos((210°)/2) &= -sqrt((1 + cos(210°))/2) = -sqrt((1 - sqrt(3)/2)/2) "//" 1 - sqrt(3)/2 = (2 - sqrt(3))/2 \
+cos((210°)/2) &= -sqrt(((2 - sqrt(3))/2)/2) = -sqrt((2 - sqrt(3))/4) = -sqrt(2 - sqrt(3))/2 \
+tan((210°)/2) &= -sqrt((1-cos(210°))/(1+cos(210°))) = -sqrt(((2 + sqrt(3))/2)/((2 - sqrt(3))/2)) = - sqrt((2+sqrt(3))/(2 - sqrt(3))) dot sqrt((2+sqrt(3))/(2 + sqrt(3))) \
+-sqrt(((2+sqrt(3))^2)/((2)^2 - (sqrt(3))^2)) &= -2-sqrt(3)
+$
