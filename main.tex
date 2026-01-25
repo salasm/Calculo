@@ -1,0 +1,193 @@
+\documentclass[12pt]{article}
+
+% Language setting
+% Replace `english' with e.g. `spanish' to change the document language
+\usepackage[spanish]{babel}
+
+% Set page size and margins
+% Replace `letterpaper' with `a4paper' for UK/EU standard size
+\usepackage[letterpaper,top=2cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
+
+\pagestyle{plain}
+
+% Useful packages
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+%\usepackage[sfdefault]{carlito}
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\usepackage{setspace}
+\usepackage{float}  
+
+\title{\textbf{Actividad 2}}
+\author{Miguel Salas García}
+\date{23 de enero de 2026}
+
+\begin{document}
+\maketitle
+\onehalfspacing
+
+
+\begin{abstract}
+En esta actividad de laboratorio vamos a realizar un estudio de funciones con el editor de LaTeX Overleaf. Tal como se ha propuesto en el foro, estudiaremos el dominio, la paridad, el crecimiento, la periodicidad y la acotación de la función: 
+$$\frac{x}{x^2+1} + sin(x)$$
+Además del estudio de la función, la finalidad de la actividad consiste en aprender a manejar una herramienta de cálculo computacional para elaborar un texto científico, tal como se nos ha enseñado en la sesión de laboratorio. Aprenderemos a usar distintos comandos o paquetes necesarios para estructurar documentos de este tipo, además de usar comandos para generar expresiones matemáticas o carga y presentación de gráficos. 
+
+\end{abstract}
+
+\section*{Dominio}
+Si nos fijamos en la función, es una combinación de una función racional y una función trigonométrica. Para obtener el dominio, podemos dividirla en dos partes. Primero sacaremos el dominio de la función racional $\frac{x}{x^2+1}$.
+Al tratarse de una fracción, debemos averiguar si hay casos en los que $x$ puede darnos una indeterminación. Para ello igualamos el denominador $x^2 + 1$ a 0.
+
+$$
+x^2 +1 = 0 \text{ // } x^2 = -1 \text{ // } x = \sqrt{-1}
+$$
+
+Como vemos, las soluciones a la ecuación del denominador no se encuentran en el dominio de los números reales, por tanto, si el denominador nunca se anula, el dominio de la función racional es todo $\mathbb{R}$. A continuación, sacamos el dominio de la función trigonométrica $sin(x)$. La función seno está definida para todo número real. Por lo tanto, su dominio también es $\mathbb{R}$.
+Si ambas partes de la función están definidas en todo $\mathbb{R}$. El dominio de la función es:
+$$ D_f = x \in \mathbb{R}$$
+
+
+\section*{Paridad}
+La siguiente característica que vamos a estudiar es la paridad de la función, de esta manera sabremos si la función presenta o no simetría. Si repasamos la teoría, una función es par si $f(-x) = f(x)$ para todo $x \in \mathbb{R}$ y presenta simetría con respecto al eje vertical. Si la función es impar: $f(-x) = -f(x)$ para todo $x \in \mathbb{R}$ y presentará una simetría con respecto al origen.
+
+Hagamos pues el cálculo:
+\begin{align*}
+f(-x) & = \frac{-x}{(-x)^2 +1} + sin(-x) \\
+f(-x) & = \frac{-x}{x^2 +1} - sin(x)
+\end{align*}
+
+Como vemos, $f(-x) = -f(x)$. Por tanto, la función es impar y presenta una simetría con respecto al origen de coordenadas.
+Si usamos cualquier herramienta que permita ver la gráfica de la función, podremos apreciar mejor esta simetría impar.
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5 \linewidth]{graph.png}
+\caption{\label{fig:graph} Gráfica de la función}
+\end{figure}
+
+
+\section*{Crecimiento}
+
+A continuación, analizaremos  intervalos de el crecimiento o decrecimiento de la función. Ya podemos observar en la gráfica que la función crece y decrece por intervalos. Si repasamos la teoría, se nos explica que para determinar el crecimiento o decrecimiento de una función, se usa la tasa de variación $\Delta y = f'(x) - f(x)$, la diferencia entre la función derivada y la función original. 
+\\
+\\
+Matemáticamente, la forma más práctica de averiguar si la función crece o decrece es simplemente calculando la derivada de la función y observando si el valor es positivo o negativo según los valores que tome $x$. La derivada nos da la pendiente de la recta tangente a una función en un punto. Si $f'(x) > 0$, tendremos un intervalo en el que la función crece y si $f'(x) < 0$, la función decrece. Los puntos donde $f'(x) = 0$ son los valles o picos de la función, donde la pendiente es nula. Empezamos por calcular la derivada de la función.
+
+\begin{align*}
+f'(x) & = (\frac{x}{x^2+1})' + (sin(x))' \\
+f'(x) & = \frac{1  \cdot (x^2 +1) - x \cdot 2x}{(x^2 +1)^2} + cos(x) \\
+f'(x) & = \frac{1  - x^2}{x^4 +2x^2 + 1 } + cos(x)
+\end{align*}
+
+Si analizamos la parte racional de la función, el denominador tiene potencias pares, por tanto, siempre será mayor que cero, es decir, siempre será positivo. Con respecto al numerador: si $x^2 < 1$, $1 - x^2 > 0$ y si $x^2 > 1$, $1 - x^2 < 0$. La función $cos(x)$ oscila entre -1 y 1, no tiene un signo constante. Si $x = 1$, la función racional será 0 y el $cos(1)$ es positivo. En definitiva, $f(x)$ crece y decrece por intervalos, según el valor de $x$.
+
+\section*{Periodicidad}
+A continuación analizamos la periodicidad de la función. Como dice el tema 5, la función es periódica, con período $T$, sí se cumple que para todo $x$ en su dominio:
+$$
+f(x + T) = f(x)
+$$ 
+La segunda parte de la función es $sin(x)$, la cual tiene una periodicidad de $2\pi$ y se cumple:
+$$sin(x + 2\pi) = sin(x)$$
+Sin embargo, la función racional $\frac{x}{x^2+1}$ no es periódica ya que no repite valores de forma regular. Si hacemos una suma de una función periódica con una no periódica, el resultado es que la función no se considera periódica. Aunque en la gráfica presente oscilaciones que parecen similares, no se repiten los mismos valores. Para valores de $x$ grandes, la función racional tiende a 0 y prevalece la función periódica. Si hacemos el supuesto de que $f(x)$ es periódica con período $T$, veremos la contradicción.
+$$f(x + T) = f(x)$$
+Si sustituimos en nuestra función:
+$$\frac{x + T}{(x+T)^2 + 1 } +sin(x + T) = \frac{x}{x^2 + 1 } +sin(x) $$
+Como $sin(x+T) = sin(x)$ solamente si $T = 2k\pi$ quedaría:
+$$\frac{x + T}{(x+T)^2 + 1 } = \frac{x}{x^2 + 1 }$$ para todo $x$ en su dominio, lo cual es falso porque $\frac{x}{x^2 +1}$ no se repite con ningún período $T$.
+
+\section*{Acotación}
+Finalmente, analizaremos la acotación. Repasando el temario, sabemos que una función está acotada por debajo si existe un número real $K$, denominado cota inferior, tal que todos los valores de la función son mayores que él. Es decir, para todo $x$ en su dominio:
+$$f(x) > K$$
+
+Por el contrario, si existe un número real $K'$, denominado cota superior, tal que todos los valores de la función son inferiores que éste, diremos que la función está acotada por encima.
+$$f(x) < K'$$
+Para todo $x$ en su dominio. Si la función está acotada por encima y por debajo, diremos que está acotada. Viendo la gráfica de la función, parece que está acotada por encima y por debajo. Sabemos que la parte trigonométrica de la función, $sin(x)$, está acotada entre -1 y 1.
+$$-1 \le sin(x) \le 1$$
+La parte racional se puede demostrar que está acotada usando su derivada. Sabemos que si la derivada se anula en un valor determinado, la función está en un punto crítico (máximo o mínimo). Como el denominador de la derivada siempre será positivo, vamos a fijarnos solamente en los casos que el numerador se anula:
+\begin{align*}
+1-x^2 & = 0 \\
+x^2 & = 1 \\
+x & \pm 1 
+\end{align*}
+
+Una vez tenemos los valores en los que la derivada se anula. Sustituimos la $x$ por 1 y -1 en la función principal, para ver en qué valores de $f(x)$ la parte racional se acota por encima y por debajo.
+\begin{align*}
+f(-1) & = \frac{-1}{(-1)^2 +1} = -\frac{1}{2} \\
+f(1) & = \frac{1}{1^2 +1} = \frac{1}{2}
+\end{align*}
+
+Así podemos demostrar que la parte racional está acotada en:
+$$ -\frac{1}{2} \le \frac{x}{x^2 +1} \le \frac{1}{2}$$ 
+
+Por último, si sumamos las cotas inferiores y superiores de la parte racional y parte trigonométrica, sabremos que la función está acotada de la siguiente manera:
+$$ -\frac{3}{2} \le \frac{x}{x^2 +1} + sin(x) \le \frac{3}{2} $$
+
+Usando cualquier herramienta gráfica podemos ver la función acotada y que los picos y valles de la función no superan -1.5 y 1.5 en el eje de ordenadas $f(x)$.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6 \linewidth]{graph2.png}
+\caption{\label{fig:graph2} Máximo de la función}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8 \linewidth]{graph3.png}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.25 \linewidth]{functions.png}
+\caption{\label{fig:functions} Función acotada}
+\end{figure}
+
+\section*{Continuidad y límites}
+Para acabar nuestro análisis, podemos añadir que al tratarse de una función con una parte racional, donde el denominador nunca es 0, hace que esta parte sea continua en todo $\mathbb{R}$. La función $sin(x)$ también es continua, de modo que la suma de dos funciones continuas hace que nuestra función sea continua en todo $\mathbb{R}$.
+
+En cuanto a los límites, la teoría nos dice que si una función es continua en todo $\mathbb{R}$, el límite cuando $x$ tiende a un punto finito $a$, nos debe dar $f(a)$:
+\[
+\lim_{x \to a} f(x) = f(a)
+\]
+Por ejemplo:
+\[
+\lim_{x \to 1} \frac{x}{x^2+1} + sin(x)  = 
+\frac{1}{1^2+1} + sin(1) = \frac{1}{2} + sin(1)
+\]
+Cuando $x \to \infty$ o $x \to -\infty$ volvemos a separar por partes:
+\[
+\lim_{x \to \infty} \frac{x}{x^2+1}
+\]
+
+Si dividimos por $x$ numerador y denominador, nos queda:
+\[
+\lim_{x \to \infty} \frac{1}{x+\frac{1}{x}}  = 0
+\] 
+
+$sin(x)$ no tiene límite ya que oscila siempre entre -1 y 1. En conclusión, los límites en puntos finitos serán igual al valor de la función en ese punto y los límites en infinito no existen por la oscilación de $sin(x)$.
+\\
+\\
+Aquí finaliza el análisis de la función.
+
+\begin{thebibliography}{9}
+
+\bibitem{libro}
+Robert, A., 
+\textit{Cálculo}, 6 ed., Portillo, I., Madrid: Addison Wesley, 2009.
+
+\bibitem{web1}
+Documentación Overleaf
+\url{https://www.overleaf.com/learn}.
+
+\bibitem{web2}
+ChatGPT
+\url{https://chatgpt.com}
+
+\bibitem{temario}
+Temario de clase.
+
+\end{thebibliography}
+
+\end{document}
